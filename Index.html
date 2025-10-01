@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="SkemMa720 - Anaxagoras the Demished Scholar character introduction.">
+    <meta name="author" content="Nayla">
+    <title>SkeMma720</title>
+    <link rel="stylesheet" type="text/css" href="SkemMa720.css">
+    <style>
+        .glossary {
+            text-decoration: underline;
+            color: #d4af37;
+            cursor: pointer;
+        }
+        .glossary:hover {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <div class="header">
+            <div class="header">
+                <h1 class="judul">SkemMa720</h1>
+            </div>
+
+            <div class="header-img">
+                <img src="demished scholar.jpg" alt="Header Image">
+                <p>Anaxagoras The Demished Scholar</p>
+            </div>
+
+        <div class="menu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">All Characters</a></li>
+                <li><a href="#">Previous Character</a></li>
+                <li><a href="#">Next Character</a></li>
+            </ul>
+        </div>
+
+        <div class="badan">
+            <div class="sidebar">
+                <h2>Navigation</h2>
+                <ul>
+                    <li><a href="#">Details</a></li>
+                    <li><a href="#">Light Cone</a></li>
+                    <li><a href="#">Traces</a></li>
+                    <li><a href="#">Relics</a></li>
+                    <li><a href="#">Eidolons</a></li>
+                    <li><a href="#">Information</a></li>
+                </ul>
+            </div>
+
+            <div class="content">
+                <h3>Character Introduction</h3>
+                
+                <p onclick="toggleAudio('voice1')" style="cursor:pointer; color:#d4af37;">
+                    "My name is Anaxagoras, one of the Seven Sages of the 
+                    <span class="glossary" onclick="alert('Grove of Epiphany: Tempat lahirnya para filsuf dan pusat pengetahuan.')">Grove of Epiphany</span>, 
+                    founder of the <span class="glossary" onclick="alert('Nousporists: Sebuah aliran pemikiran yang didirikan oleh Anaxagoras.')">Nousporists</span>. 
+                    Now, don't make me repeat the following again. Rule number one: Do not call me Anaxa. 
+                    Rule number two: Never interrupt me — silence is golden. Remember that."
+                </p>
+                <audio id="voice1" src="anaxa1.mp3" hidden></audio>
+
+                <p>
+                    The Grove of Epiphany</span>, 
+                    where knowledge flourishes and philosophers are born. Yet here stands Anaxagoras the blasphemer, the 
+                    <span class="glossary" onclick="alert('Chrysos Heir: Pewaris Chrysos, simbol warisan pemikiran kuno.')">Chrysos Heir</span> 
+                    who challenges the <span class="glossary" onclick="alert('Coreflame of Reason: Sumber kebenaran dan logika tertinggi dalam filsafat Anaxagoras.')">Coreflame of Reason</span>. 
+                    He is questioned: Would you defy the prophecy even if you must bear infamy, and insist on diving the thorns of doubt into the 
+                    <span class="glossary" onclick="alert('Sacred Tree of Wisdom: Pohon mistis yang melambangkan dasar kebijaksanaan dan pengetahuan abadi, dianggap tak tersentuh.')">Sacred Tree of Wisdom</span>?
+                </p>
+
+                <p><em> "Ridiculous. In a world full of lies, I am the only truth." </em></p>
+            </div>
+        </div>
+
+        <div class="clear"></div>
+
+        <div class="footer">        
+            <ul>
+                <li><a href="#">Combat</a></li>
+                <li><a href="#">Voice</a></li>
+                <li><a href="#">Story</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function toggleAudio(id) {
+            const audio = document.getElementById(id);
+            if (audio.paused) {
+                audio.play();
+            } else {
+                audio.pause();
+                audio.currentTime = 0;
+            }
+        }
+    </script>
+</body>
+</html>
